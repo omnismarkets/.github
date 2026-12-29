@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-label="Omnis Markets: IA práctica para pymes. Automatización y agentes. Madrid, España.">
+<title>Omnis Markets · IA práctica para pymes</title>
+<defs>
+<linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1600" y2="500"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#fff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0.03"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.8"/><stop offset=".5" stop-color="#fff" stop-opacity="0.12"/><stop offset="1" stop-color="#2f66d0" stop-opacity=".55"/></linearGradient>
+<radialGradient id="shade"><stop offset=".3" stop-color="#000814" stop-opacity="0.55"/><stop offset="1" stop-color="#000814" stop-opacity="0"/></radialGradient>
+<linearGradient id="f0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f66d0" stop-opacity="0.55"/><stop offset=".6" stop-color="#2f66d0" stop-opacity="0.22"/><stop offset="1" stop-color="#2f66d0" stop-opacity="0"/></linearGradient><linearGradient id="f1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset=".6" stop-color="#ffffff" stop-opacity="0.04"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><linearGradient id="f2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f66d0" stop-opacity="0.4"/><stop offset=".6" stop-color="#2f66d0" stop-opacity="0.16"/><stop offset="1" stop-color="#2f66d0" stop-opacity="0"/></linearGradient><linearGradient id="f3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/><stop offset=".6" stop-color="#ffffff" stop-opacity="0.03"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<mask id="gap" maskUnits="userSpaceOnUse" x="-300" y="-300" width="600" height="600"><rect x="-300" y="-300" width="600" height="600" fill="#fff"/><circle cx="0" cy="-198" r="87" fill="#000"/><circle cx="-204" cy="0" r="87" fill="#000"/><circle cx="204" cy="0" r="87" fill="#000"/><circle cx="0" cy="199" r="87" fill="#000"/></mask>
+<clipPath id="frame"><rect width="1600" height="500" rx="34"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1600" height="500" fill="#0f1e35"/>
+<path d="M880 -40 C 1040 150, 1300 90, 1640 290 L1640 -40 Z" fill="url(#f0)"/><path d="M880 -40 C 1040 150, 1300 90, 1640 290" fill="none" stroke="url(#rim)" stroke-width="2"/><path d="M700 540 C 960 330, 1250 520, 1640 170 L1640 540 Z" fill="url(#f1)"/><path d="M700 540 C 960 330, 1250 520, 1640 170" fill="none" stroke="url(#rim)" stroke-width="2"/><path d="M1120 540 C 1220 390, 1450 440, 1640 320 L1640 540 Z" fill="url(#f2)"/><path d="M1120 540 C 1220 390, 1450 440, 1640 320" fill="none" stroke="url(#rim)" stroke-width="2"/><path d="M-40 360 C 200 330, 420 530, 860 540 L-40 540 Z" fill="url(#f3)"/><path d="M-40 360 C 200 330, 420 530, 860 540" fill="none" stroke="url(#rim)" stroke-width="2"/>
+<ellipse cx="262" cy="432" rx="230" ry="46" fill="url(#shade)"/>
+<rect x="82" y="70" width="360" height="360" rx="80" fill="url(#glass)" stroke="url(#edge)" stroke-width="3"/>
+<g transform="translate(262 250) scale(.56)" fill="none" stroke="#ffffff">
+<g mask="url(#gap)"><circle r="252" stroke-width="30"/><circle r="193" stroke-width="28"/></g>
+<path d="M0 -150V-85M0 85V150M-155 0H-85M85 0H155" stroke-width="30"/>
+<g stroke-width="42"><circle cx="0" cy="-198" r="53"/><circle cx="-204" cy="0" r="53"/><circle cx="204" cy="0" r="53"/><circle cx="0" cy="199" r="53"/></g>
+<circle r="85" stroke-width="39"/>
+</g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="520" y="208" font-size="100" font-weight="800" fill="#ffffff" textLength="850" lengthAdjust="spacingAndGlyphs">OMNIS MARKETS</text>
+<rect x="524" y="244" width="96" height="9" rx="4.5" fill="#6f9bea"/>
+<text x="520" y="330" font-size="56" font-weight="600" fill="#e3e9f4" textLength="620" lengthAdjust="spacingAndGlyphs">IA práctica para pymes</text>
+<text x="522" y="394" font-size="34" font-weight="500" fill="#aebbd3" textLength="690" lengthAdjust="spacingAndGlyphs">Automatización y agentes · Madrid, España</text>
+</g>
+</g>
+<rect x="1" y="1" width="1598" height="498" rx="33" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+</svg>
